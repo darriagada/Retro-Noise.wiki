@@ -1,0 +1,1 @@
+Since these textures are inspired by retro animation and old time films you can mix them with some time distorsion effects such as Posterize Time so it give your animation this _stop-motion_ like flow.
