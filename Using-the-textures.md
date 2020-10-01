@@ -11,7 +11,7 @@ Drag and drop or import the texture you want to use into your library.
 ![Importing the textures…](https://github.com/darriagada/vintage-grit-textures/blob/master/_assets/wiki/01_import.png)
 
 ### Step 2
-Right click on it and choose **Interpret Footage > Main…**. In the modal window find the **Loop** field and **999**, press enter.
+Right click on it and choose **Interpret Footage > Main…**. In the modal window find the **Loop** field and type **999**, press OK.
 
 ![Interpret footage menu](https://github.com/darriagada/vintage-grit-textures/blob/master/_assets/wiki/02_interpret.png)
 
