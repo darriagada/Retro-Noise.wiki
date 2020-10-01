@@ -1,4 +1,4 @@
-Included within the releases, you'll find the textures in .mp4 format and a legacy After Effects file with the textures ready to drag and drop.
+Included within the releases, you'll find .mp4 files and a legacy After Effects file with the textures ready to drag and drop.
 
 Just choose your texture and drag it onto your project.
 
